@@ -6,6 +6,18 @@
 
 🎯 Goal: A working MVP supported by requirements, design, implementation and testing evidence.
 
+## Group Members
+
+| Name | Student ID |
+| :--- | :--- |
+| XU Lanxin | 13744757 |
+| ZHANG Zhiyuan | 14284771 |
+| AW Chun Yin | 14282568 |
+| XIE Jiayan | 13412161 |
+| CEN Yinchi | 14369152 |
+| WONG Chingfung | 13886514 |
+| CHI Xuanyi | 13766796 |
+
 ## Final Presentation
 
 The team's final presentation materials for COMP3500SEF are linked below. They are
