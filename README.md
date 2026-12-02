@@ -30,33 +30,23 @@
 | Demo visuals | P3 Review & Presentation | XIE Jiayan |
 | Visual walkthrough report | P4 Finalisation | XU Lanxin |
 
-### Phase ownership
-
-| Phase | Window | Focus | Owners |
-| :--- | :--- | :--- | :--- |
-| P1 Initiation | 09.16–09.30 | Charter, schedule, design, test plan, repository, API / DB / frontend skeletons | XU Lanxin, ZHANG Zhiyuan, AW Chun Yin, XIE Jiayan, CEN Yinchi, CHI Xuanyi |
-| P2 Build | 10.01–10.31 | Core endpoints and screens, CI, deployment, release v0.1, migration scripts | XIE Jiayan, CHI Xuanyi, AW Chun Yin, CEN Yinchi, ZHANG Zhiyuan, XU Lanxin |
-| P3 Review & Presentation | 11.01–11.23 | Regression, user manual, demo video, presentation materials | ZHANG Zhiyuan, AW Chun Yin, XIE Jiayan, XU Lanxin, CHI Xuanyi |
-| P4 Finalisation | 12.01–12.07 | Final report, quality report, frozen builds and scripts | XU Lanxin, ZHANG Zhiyuan, AW Chun Yin, XIE Jiayan, CEN Yinchi, CHI Xuanyi |
-| P5 Submission | 12.08 | Submission package | XU Lanxin |
-
 ## Project Milestones and Quality Gates
 
-The gate definitions below come from the [Project Gate workbook](<docs/planning/Group2-Project Gate.xlsx>). The workbook defines the checks and target dates; it does not record a pass/fail outcome, so this table describes the planned gates rather than certified results.
+Planned G1–G9 gates from the [Project Gate workbook](<docs/planning/Group2-Project Gate.xlsx>): dates and owners only; no pass/fail results are recorded.
 
-| Gate | Target date | What must be true | Owner as recorded |
-| :--- | :--- | :--- | :--- |
-| G1 · Scope | 2026-09-18 | Project charter, module list and weekly meeting time confirmed | XU Lanxin |
-| G2 · Design freeze | 2026-09-23 | ER model, API contract and wireframes agreed; repository and branching convention live | XIE Jiayan, CEN Yinchi, XU Lanxin*, AW Chun Yin |
-| G3 · Logbook #1 | 2026-09-30 | Every member has submitted Logbook #1 | All members |
-| G4 · MVP skeleton | 2026-09-30 | Frontend, backend and database skeletons run; CI pipeline green | CHI Xuanyi, XIE Jiayan, CEN Yinchi, AW Chun Yin |
-| G5 · Release v0.1 | 2026-10-30 | Docker deployment and internal release v0.1 working from a clean environment | AW Chun Yin |
-| G6 · Integration | 2026-10-23 | Backend endpoints connected to the frontend screens | CHI Xuanyi, XIE Jiayan |
-| G7 · MVP demoable | 2026-10-30 | All core flows work end to end; first quality report published | XIE Jiayan, ZHANG Zhiyuan |
-| G8 · Feature freeze | 2026-11-30 | No new features; regression passed; presentation materials final | All members |
-| G9 · Submission | 2026-12-08 | Report, video, README and all deliverables submitted as one package | XU Lanxin |
+| Gate | Target | Owner |
+| :--- | :--- | :--- |
+| G1 Scope | 09-18 | XU Lanxin |
+| G2 Design freeze | 09-23 | XIE Jiayan, CEN Yinchi, XU Lanxin*, AW Chun Yin |
+| G3 Logbook #1 | 09-30 | All members |
+| G4 MVP skeleton | 09-30 | CHI Xuanyi, XIE Jiayan, CEN Yinchi, AW Chun Yin |
+| G5 Release v0.1 | 10-30 | AW Chun Yin |
+| G6 Integration | 10-23 | CHI Xuanyi, XIE Jiayan |
+| G7 MVP demoable | 10-30 | XIE Jiayan, ZHANG Zhiyuan |
+| G8 Feature freeze | 11-30 | All members |
+| G9 Submission | 12-08 | XU Lanxin |
 
-\* The source workbook still lists WONG Chingfung as the wireframes owner for G2. The README uses the actual owner after the handover described above.
+\* G2 wireframes were reassigned to XU Lanxin; the source workbook still lists WONG Chingfung.
 
 ## Planning Records
 
