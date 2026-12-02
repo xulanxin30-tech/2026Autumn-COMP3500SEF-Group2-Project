@@ -68,6 +68,21 @@ The team's original planning workbooks are versioned in this repository so the e
 | Task Tracker | [Group2-Task Tracker.xlsx](<docs/planning/Group2-Task Tracker.xlsx>) | Deliverables, dependencies, acceptance criteria, completion dates and sign-offs. |
 | Project Gate | [Group2-Project Gate.xlsx](<docs/planning/Group2-Project Gate.xlsx>) | G1–G9 milestone definitions, target dates and owners. |
 
+## Project Report
+
+The full written report for COMP3500SEF Group 2 is available in two places:
+
+| Format | Link | Notes |
+| :--- | :--- | :--- |
+| PDF in this repository | [Group2-Project Report.pdf](<docs/Group2-Project Report.pdf>) | Versioned alongside the source code so it remains available with the project. |
+| PDF on SharePoint | [Open the original report on SharePoint](https://mailouhkedu-my.sharepoint.com/:b:/r/personal/s1374475_live_hkmu_edu_hk/Documents/Group2-Project%20Report.pdf?d=w78d12878ffd549a6895be9d57cb5e3e7&csf=1&web=1&e=5zNztT) | Original HKMU SharePoint copy; access may require a university account. |
+
+The report covers the requirements engineering, software design, implementation,
+validation and planned evolution of the Logistics Management System. Its
+appendices include the use-case model, layered architecture, ER diagram, core
+sequence diagrams, shipment status model, requirements tables and the atomic
+shipment-creation listing.
+
 ## Final Presentation
 
 The team's final presentation materials for COMP3500SEF are linked below. They are
@@ -107,6 +122,8 @@ materials can be reviewed and then merged into `main`.
   planned G1–G9 checks, target dates and owners.
 - [Planning records](#planning-records): links to the Flow Board, Task Tracker and
   Project Gate workbooks.
+- [Project report](#project-report): the full PDF report, with a repository copy
+  and the original SharePoint link.
 - [Final presentation](#final-presentation): links to the recorded presentation
   video and the final slide deck.
 - [Operation guide](#operation-guide): how to run the project locally —
@@ -147,6 +164,7 @@ materials can be reviewed and then merged into `main`.
 │   ├── PROJECT.md 📝
 │   ├── USER_STORIES.md 📋
 │   ├── WIREFRAMES.md 🖼️
+│   ├── Group2-Project Report.pdf 📑
 │   ├── openapi.yaml 🔌
 │   ├── planning/ 📊
 │   │   ├── Group2-Flow Board.xlsx
@@ -187,7 +205,8 @@ see [Documentation](#documentation) and the linked guides for full detail.
 | `.gitignore` | [View](.gitignore) | File | Root-level ignore rules for generated files, installed dependencies and local databases. |
 | `Dockerfile` | [View](Dockerfile) | File | Builds the backend from `python:3.12-slim`, exposes port 8000 and runs `backend/server.py` with `LMS_HOST=0.0.0.0`. |
 | `README.md` | [View](README.md) | File | This document: project overview, current status, documentation index, repository layout and local run instructions. |
-| `docs/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/docs) | Folder | Requirements, design and planning documents: user stories, wireframes, ER diagram, OpenAPI spec, project record, UI plans, planning workbooks and team guides. |
+| `docs/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/docs) | Folder | Requirements, design and planning documents: the project report, user stories, wireframes, ER diagram, OpenAPI spec, project record, UI plans, planning workbooks and team guides. |
+| `docs/Group2-Project Report.pdf` | [View](<docs/Group2-Project Report.pdf>) | File | Full written COMP3500SEF Group 2 report covering requirements, design, implementation, validation and evolution. |
 | `docs/planning/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/docs/planning) | Folder | Original team planning workbooks for the flow board, task tracker and project gates. |
 | `docs/planning/Group2-Flow Board.xlsx` | [View](<docs/planning/Group2-Flow Board.xlsx>) | File | Member roles, phase-by-phase responsibilities and the note recording WONG Chingfung's reassigned tasks. |
 | `docs/planning/Group2-Task Tracker.xlsx` | [View](<docs/planning/Group2-Task Tracker.xlsx>) | File | Deliverables, dependencies, acceptance criteria, completion dates and sign-offs. |
