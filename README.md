@@ -8,15 +8,65 @@
 
 ## Group Members
 
-| Name | Student ID |
-| :--- | :--- |
-| XU Lanxin | 13744757 |
-| ZHANG Zhiyuan | 14284771 |
-| AW Chun Yin | 14282568 |
-| XIE Jiayan | 13412161 |
-| CEN Yinchi | 14369152 |
-| WONG Chingfung | 13886514 |
-| CHI Xuanyi | 13766796 |
+| Name | Student ID | Project role | Contribution status |
+| :--- | :--- | :--- | :--- |
+| XU Lanxin | 13744757 | Team Lead / Project Manager | Contributed |
+| ZHANG Zhiyuan | 14284771 | QA / Test Engineer | Contributed |
+| AW Chun Yin | 14282568 | DevOps & Documentation | Contributed |
+| XIE Jiayan | 13412161 | Backend Developer | Contributed |
+| CEN Yinchi | 14369152 | Database Engineer | Contributed |
+| WONG Chingfung | 13886514 | Originally assigned UI / design work | **0 contributions — all tasks reassigned** |
+| CHI Xuanyi | 13766796 | Frontend Developer | Contributed |
+
+> ℹ️ **Contribution note:** WONG Chingfung made no contribution to the project. Every deliverable originally assigned to him was taken over by other members, as recorded in the [Flow Board](<docs/planning/Group2-Flow Board.xlsx>). A few dependency cells in the [Task Tracker](<docs/planning/Group2-Task Tracker.xlsx>) still carry his name; those are stale references, not evidence of his contribution.
+
+### Task handover from WONG Chingfung
+
+| Original task | Phase | Completed by |
+| :--- | :--- | :--- |
+| User stories and wireframes | P1 Initiation | XU Lanxin |
+| Figma mockups and UI style guide | P1 Initiation | Other members (covered by the Flow Board handover note) |
+| Screen mockups and usability | P2 Build | CHI Xuanyi and XU Lanxin |
+| Demo visuals | P3 Review & Presentation | XIE Jiayan |
+| Visual walkthrough report | P4 Finalisation | XU Lanxin |
+
+### Phase ownership
+
+| Phase | Window | Focus | Owners |
+| :--- | :--- | :--- | :--- |
+| P1 Initiation | 09.16–09.30 | Charter, schedule, design, test plan, repository, API / DB / frontend skeletons | XU Lanxin, ZHANG Zhiyuan, AW Chun Yin, XIE Jiayan, CEN Yinchi, CHI Xuanyi |
+| P2 Build | 10.01–10.31 | Core endpoints and screens, CI, deployment, release v0.1, migration scripts | XIE Jiayan, CHI Xuanyi, AW Chun Yin, CEN Yinchi, ZHANG Zhiyuan, XU Lanxin |
+| P3 Review & Presentation | 11.01–11.23 | Regression, user manual, demo video, presentation materials | ZHANG Zhiyuan, AW Chun Yin, XIE Jiayan, XU Lanxin, CHI Xuanyi |
+| P4 Finalisation | 12.01–12.07 | Final report, quality report, frozen builds and scripts | XU Lanxin, ZHANG Zhiyuan, AW Chun Yin, XIE Jiayan, CEN Yinchi, CHI Xuanyi |
+| P5 Submission | 12.08 | Submission package | XU Lanxin |
+
+## Project Milestones and Quality Gates
+
+The gate definitions below come from the [Project Gate workbook](<docs/planning/Group2-Project Gate.xlsx>). The workbook defines the checks and target dates; it does not record a pass/fail outcome, so this table describes the planned gates rather than certified results.
+
+| Gate | Target date | What must be true | Owner as recorded |
+| :--- | :--- | :--- | :--- |
+| G1 · Scope | 2026-09-18 | Project charter, module list and weekly meeting time confirmed | XU Lanxin |
+| G2 · Design freeze | 2026-09-23 | ER model, API contract and wireframes agreed; repository and branching convention live | XIE Jiayan, CEN Yinchi, XU Lanxin*, AW Chun Yin |
+| G3 · Logbook #1 | 2026-09-30 | Every member has submitted Logbook #1 | All members |
+| G4 · MVP skeleton | 2026-09-30 | Frontend, backend and database skeletons run; CI pipeline green | CHI Xuanyi, XIE Jiayan, CEN Yinchi, AW Chun Yin |
+| G5 · Release v0.1 | 2026-10-30 | Docker deployment and internal release v0.1 working from a clean environment | AW Chun Yin |
+| G6 · Integration | 2026-10-23 | Backend endpoints connected to the frontend screens | CHI Xuanyi, XIE Jiayan |
+| G7 · MVP demoable | 2026-10-30 | All core flows work end to end; first quality report published | XIE Jiayan, ZHANG Zhiyuan |
+| G8 · Feature freeze | 2026-11-30 | No new features; regression passed; presentation materials final | All members |
+| G9 · Submission | 2026-12-08 | Report, video, README and all deliverables submitted as one package | XU Lanxin |
+
+\* The source workbook still lists WONG Chingfung as the wireframes owner for G2. The README uses the actual owner after the handover described above.
+
+## Planning Records
+
+The team's original planning workbooks are versioned in this repository so the evidence can be reviewed alongside the code:
+
+| Record | Link | Contents |
+| :--- | :--- | :--- |
+| Flow Board | [Group2-Flow Board.xlsx](<docs/planning/Group2-Flow Board.xlsx>) | Member roles, phase-by-phase responsibilities and the task reassignment note. |
+| Task Tracker | [Group2-Task Tracker.xlsx](<docs/planning/Group2-Task Tracker.xlsx>) | Deliverables, dependencies, acceptance criteria, completion dates and sign-offs. |
+| Project Gate | [Group2-Project Gate.xlsx](<docs/planning/Group2-Project Gate.xlsx>) | G1–G9 milestone definitions, target dates and owners. |
 
 ## Final Presentation
 
@@ -51,6 +101,12 @@ materials can be reviewed and then merged into `main`.
 
 ## Documentation
 
+- [Group members and task handover](#group-members): roles, student IDs and the
+  recorded reassignment of WONG Chingfung's tasks.
+- [Project milestones and quality gates](#project-milestones-and-quality-gates):
+  planned G1–G9 checks, target dates and owners.
+- [Planning records](#planning-records): links to the Flow Board, Task Tracker and
+  Project Gate workbooks.
 - [Final presentation](#final-presentation): links to the recorded presentation
   video and the final slide deck.
 - [Operation guide](#operation-guide): how to run the project locally —
@@ -92,6 +148,10 @@ materials can be reviewed and then merged into `main`.
 │   ├── USER_STORIES.md 📋
 │   ├── WIREFRAMES.md 🖼️
 │   ├── openapi.yaml 🔌
+│   ├── planning/ 📊
+│   │   ├── Group2-Flow Board.xlsx
+│   │   ├── Group2-Task Tracker.xlsx
+│   │   └── Group2-Project Gate.xlsx
 │   ├── ui/ 🎨
 │   └── guides/ 📖
 │       ├── USER_MANUAL.md 📘
@@ -120,34 +180,38 @@ see [Documentation](#documentation) and the linked guides for full detail.
 
 | Path | Link | Type | Description |
 | :--- | :---: | :---: | :--- |
-| `.github/` | [Browse](https://github.com/xulanxin30-tech/COMP3500SEF-Group-Project/tree/main/.github) | Folder | GitHub-side configuration: the pull request template and CI workflow definitions. |
+| `.github/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/.github) | Folder | GitHub-side configuration: the pull request template and CI workflow definitions. |
 | `.github/pull_request_template.md` | [View](.github/pull_request_template.md) | File | Required PR checklist: linked task, validation evidence, documentation updates, external sources / AI attribution, and approval from another member. |
-| `.github/workflows/` | [Browse](https://github.com/xulanxin30-tech/COMP3500SEF-Group-Project/tree/main/.github/workflows) | Folder | GitHub Actions workflow definitions for automated build and test. |
+| `.github/workflows/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/.github/workflows) | Folder | GitHub Actions workflow definitions for automated build and test. |
 | `.github/workflows/ci.yml` | [View](.github/workflows/ci.yml) | File | `Build and Test` CI on pushes and PRs to `main`: Python unittest, frontend lint / test / build, Windows startup suite, Docker image build and container health check. |
 | `.gitignore` | [View](.gitignore) | File | Root-level ignore rules for generated files, installed dependencies and local databases. |
 | `Dockerfile` | [View](Dockerfile) | File | Builds the backend from `python:3.12-slim`, exposes port 8000 and runs `backend/server.py` with `LMS_HOST=0.0.0.0`. |
 | `README.md` | [View](README.md) | File | This document: project overview, current status, documentation index, repository layout and local run instructions. |
-| `docs/` | [Browse](https://github.com/xulanxin30-tech/COMP3500SEF-Group-Project/tree/main/docs) | Folder | Requirements, design and planning documents: user stories, wireframes, ER diagram, OpenAPI spec, project record, UI plans and team guides. |
+| `docs/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/docs) | Folder | Requirements, design and planning documents: user stories, wireframes, ER diagram, OpenAPI spec, project record, UI plans, planning workbooks and team guides. |
+| `docs/planning/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/docs/planning) | Folder | Original team planning workbooks for the flow board, task tracker and project gates. |
+| `docs/planning/Group2-Flow Board.xlsx` | [View](<docs/planning/Group2-Flow Board.xlsx>) | File | Member roles, phase-by-phase responsibilities and the note recording WONG Chingfung's reassigned tasks. |
+| `docs/planning/Group2-Task Tracker.xlsx` | [View](<docs/planning/Group2-Task Tracker.xlsx>) | File | Deliverables, dependencies, acceptance criteria, completion dates and sign-offs. |
+| `docs/planning/Group2-Project Gate.xlsx` | [View](<docs/planning/Group2-Project Gate.xlsx>) | File | G1–G9 milestone definitions, target dates and owners. |
 | `docs/PROJECT.md` | [View](docs/PROJECT.md) | File | Project record: member responsibilities, provisional milestones and task / progress / decision templates. |
 | `docs/USER_STORIES.md` | [View](docs/USER_STORIES.md) | File | User stories describing the intended system behaviour. |
 | `docs/WIREFRAMES.md` | [View](docs/WIREFRAMES.md) | File | Screen wireframes and layout notes. |
 | `docs/openapi.yaml` | [View](docs/openapi.yaml) | File | HTTP API contract for the backend endpoints. |
-| `docs/ui/` | [Browse](https://github.com/xulanxin30-tech/COMP3500SEF-Group-Project/tree/main/docs/ui) | Folder | UI mockups, test cases, regression reports and screenshot evidence. |
-| `docs/guides/` | [Browse](https://github.com/xulanxin30-tech/COMP3500SEF-Group-Project/tree/main/docs/guides) | Folder | Team and product guides moved here from the repository root; see the individual files below. |
+| `docs/ui/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/docs/ui) | Folder | UI mockups, test cases, regression reports and screenshot evidence. |
+| `docs/guides/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/docs/guides) | Folder | Team and product guides moved here from the repository root; see the individual files below. |
 | `docs/guides/USER_MANUAL.md` | [View](docs/guides/USER_MANUAL.md) | File | End-user walkthrough of the running app, formerly `USER_MANUAL.md` at the root. |
 | `docs/guides/CODE_OF_CONDUCT.md` | [View](docs/guides/CODE_OF_CONDUCT.md) | File | Proposed team responsibilities and conduct, formerly `CODE_OF_CONDUCT.md` at the root. |
 | `docs/guides/CONTRIBUTING.md` | [View](docs/guides/CONTRIBUTING.md) | File | Task setup and PR workflow, formerly `CONTRIBUTING.md` at the root. |
 | `docs/guides/RELEASE_NOTES_v0.1.md` | [View](docs/guides/RELEASE_NOTES_v0.1.md) | File | Internal v0.1 release notes, formerly `RELEASE_NOTES_v0.1.md` at the root. |
 | `docs/guides/CODE.md` | [View](docs/guides/CODE.md) | File | Former code-template navigation, formerly `CODE.md` at the root. |
-| `frontend/` | [Browse](https://github.com/xulanxin30-tech/COMP3500SEF-Group-Project/tree/main/frontend) | Folder | React + TypeScript + Vite client application, with its own README and lockfile. |
-| `frontend/src/` | [Browse](https://github.com/xulanxin30-tech/COMP3500SEF-Group-Project/tree/main/frontend/src) | Folder | Application source: pages, components, API layer, hooks, stores and type definitions. |
-| `frontend/tests/` | [Browse](https://github.com/xulanxin30-tech/COMP3500SEF-Group-Project/tree/main/frontend/tests) | Folder | TypeScript suites covering API workflows and UI regression (`*.test.ts`). |
+| `frontend/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/frontend) | Folder | React + TypeScript + Vite client application, with its own README and lockfile. |
+| `frontend/src/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/frontend/src) | Folder | Application source: pages, components, API layer, hooks, stores and type definitions. |
+| `frontend/tests/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/frontend/tests) | Folder | TypeScript suites covering API workflows and UI regression (`*.test.ts`). |
 | `frontend/package.json` | [View](frontend/package.json) | File | Frontend dependencies and the `dev`, `test`, `lint`, `build` and `preview` scripts; requires Node.js >= 22.12. |
-| `backend/` | [Browse](https://github.com/xulanxin30-tech/COMP3500SEF-Group-Project/tree/main/backend) | Folder | Python backend source; the `lms.db` SQLite file is created here at runtime. |
+| `backend/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/backend) | Folder | Python backend source; the `lms.db` SQLite file is created here at runtime. |
 | `backend/server.py` | [View](backend/server.py) | File | Standard-library HTTP server serving `/api`: login, shipments, inventory, tracking events and schema v1.2 SQLite persistence. |
-| `database/` | [Browse](https://github.com/xulanxin30-tech/COMP3500SEF-Group-Project/tree/main/database) | Folder | Database schema, migration / backup tool (`db_manager.py`) and database guide. |
+| `database/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/database) | Folder | Database schema, migration / backup tool (`db_manager.py`) and database guide. |
 | `database/schema.sql` | [View](database/schema.sql) | File | SQLite schema v1.2 (`users`, `hubs`, `items`, `shipments`, `shipment_items`, `tracking_events`) with Hong Kong seed data. |
-| `tests/` | [Browse](https://github.com/xulanxin30-tech/COMP3500SEF-Group-Project/tree/main/tests) | Folder | Python `unittest` suites for the backend API, database and Windows startup script, plus the freight example. |
+| `tests/` | [Browse](https://github.com/xulanxin30-tech/2026Autumn-COMP3500SEF-Group2-Project/tree/main/tests) | Folder | Python `unittest` suites for the backend API, database and Windows startup script, plus the freight example. |
 | `tests/test_backend.py` | [View](tests/test_backend.py) | File | Backend HTTP API tests: health, seeded shipments, stock deduction, tracking events, restart persistence and listen address. |
 | `tests/test_example.py` | [View](tests/test_example.py) | File | Sample `calc_freight` examples covering positive, zero and negative weight. |
 
